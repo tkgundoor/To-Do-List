@@ -1,0 +1,6 @@
+{
+  "name": "To-Do List",
+  "description": "A complete, modern full-stack To-Do List Application with custom categories, Kanban boards, calendar views, gamified productivity tracking, custom attachments, markdown rich notes, and AI-powered task suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
